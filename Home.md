@@ -1,4 +1,6 @@
 Welcome to the seo wiki!
 
+This is list of supported Prerender engines:
 
-[[Prerender.io]]
+- [[Fake-render]]
+- [[Prerender.io]]
